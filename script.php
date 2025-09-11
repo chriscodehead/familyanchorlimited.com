@@ -67,15 +67,14 @@
 
 <script>
  function contatMail() {
-  $('i#sp5').attr("class", "fa fa-spinner fa-spin");
   var hr = new XMLHttpRequest();
   var url = "reg_process.php";
   var cotactmail = document.getElementById('email').value;
   var name = document.getElementById('name').value;
-  var sname = document.getElementById('sname').value;
   var phone = document.getElementById('phone').value;
   var message = document.getElementById('message').value;
-  var vars = "cotactmail=" + cotactmail + "&name=" + name + "&message=" + message + "&sname=" + sname + "&phone=" + phone;
+  var selected = document.querySelector('.mil-select-dropdown input[name="select"]:checked');
+  var vars = "cotactmail=" + cotactmail + "&name=" + name + "&message=" + message + "&selected=" + selected + "&phone=" + phone;
   if (cotactmail == "" || name == "" || message == "") {
    sweetUnpre("Please fill all necessary fields!");
    $('i#sp5').attr("class", "");
@@ -101,9 +100,7 @@
       } else {
        document.getElementById('email').value = "";
        document.getElementById('name').value = "";
-       document.getElementById('sname').value = "";
        document.getElementById('message').value = "";
-       document.getElementById('subject').value = "";
        document.getElementById('phone').value = "";
       }
      }

@@ -111,7 +111,7 @@ require_once('head.php') ?>
          <img src="img/team/1.jpg" alt="portrait" class="mil-portrait">
          <span class="mil-a-2 mil-ff-2 mil-fs-72">"</span>
         </div>
-        <p class="mil-ff-2 mil-a-2 mil-fs-36">Every corner cared for, so you <br> focus on what matters</p>
+        <p style="margin-bottom: 50px;" class="mil-ff-2 mil-a-2 mil-fs-36">Every corner cared for, so you <br> focus on what matters</p>
         <h1>&nbsp;</h1>
        </div>
       </div>
