@@ -44,9 +44,13 @@
  <meta itemprop="description" content="<?php print @$description; ?>">
  <meta itemprop="image" content="<?php print @$siteDomain; ?>img/favicon.png">
  <link rel="stylesheet" href="toast/jquery.toast.css">
+ <link href="sweetalert-js/sweetalert.css" rel="stylesheet" type="text/css">
+ <script type="text/javascript" src="sweetalert-js/sweetalert.min.js"></script>
  <script type="text/javascript">
   function sweetUnpre(msg) {
-   returnFunctions.showSuccessToaster(msg, 'success');
+   swal(
+    msg
+   );
   }
  </script>
 </head>

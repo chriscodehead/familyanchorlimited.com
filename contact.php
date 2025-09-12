@@ -91,7 +91,9 @@ require_once('head.php') ?>
         </div>
         <form method="post" enctype="multipart/form-data">
          <div class="row">
+
           <div class="col-6 mil-mb-15">
+           <label>Full Name*</label>
            <div class="mil-input-frame">
             <input type="text" id="name" name="name" placeholder="Name" class="mil-br-md mil-bg-m-3" autocomplete="name">
             <i class="far fa-user mil-a-2"></i>
@@ -99,6 +101,7 @@ require_once('head.php') ?>
           </div>
 
           <div class="col-6 mil-mb-15">
+           <label>Email*</label>
            <div class="mil-input-frame">
             <input type="email" id="email" name="email" placeholder="Email" class="mil-br-md mil-bg-m-3" autocomplete="email">
             <i class="far fa-at mil-a-2"></i>
@@ -106,6 +109,7 @@ require_once('head.php') ?>
           </div>
 
           <div class="col-md-6 mil-mb-15">
+           <label>Phone Number*</label>
            <div class="mil-input-frame">
             <input type="tel" id="phone" name="phone" class="mil-br-md mil-bg-m-3" placeholder="">
             <i class="far fa-mobile mil-a-2"></i>
@@ -113,6 +117,29 @@ require_once('head.php') ?>
           </div>
 
           <div class="col-md-6 mil-mb-15">
+           <label>WhatsApp Number*</label>
+           <div class="mil-input-frame">
+            <input type="tel" id="wphone" name="wphone" class="mil-br-md mil-bg-m-3" placeholder="">
+            <i class="far fa-mobile mil-a-2"></i>
+           </div>
+          </div>
+
+          <div class="col-md-12 mil-mb-15">
+           <label>Address*</label>
+           <div class="mil-input-frame">
+            <input type="text" id="address" name="address" class="mil-br-md mil-bg-m-3" placeholder="">
+           </div>
+          </div>
+
+          <div class="col-md-6 mil-mb-15">
+           <label>Select Date*</label>
+           <div class="mil-input-frame">
+            <input type="date" id="sdate" name="sdate" class="mil-br-md mil-bg-m-3" placeholder="">
+           </div>
+          </div>
+
+          <div class="col-md-6 mil-mb-15">
+           <label>Services*</label>
            <div class="mil-input-frame mil-custom-select">
             <div class="mil-select-button mil-br-md mil-bg-m-3 mil-m-1">
              <span class="mil-selected-value">Services</span>
@@ -123,40 +150,44 @@ require_once('head.php') ?>
               <label for="option1">Cleaning & House Clearance</label>
              </li>
              <li>
-              <input type="radio" id="option1" name="select" value="Apartment cleaning">
+              <input type="radio" id="option2" name="select" value="Apartment cleaning">
               <label for="option1">Apartment cleaning</label>
              </li>
              <li>
-              <input type="radio" id="option1" name="select" value="Shopping Assistance">
+              <input type="radio" id="option3" name="select" value="Shopping Assistance">
               <label for="option1">Shopping Assistance</label>
              </li>
              <li>
-              <input type="radio" id="option1" name="select" value="Care Services">
+              <input type="radio" id="option4" name="select" value="Care Services">
               <label for="option1">Care Services</label>
              </li>
              <li>
-              <input type="radio" id="option1" name="select" value="Appointments Support">
+              <input type="radio" id="option5" name="select" value="Appointments Support">
               <label for="option1">Appointments Support</label>
              </li>
              <li>
-              <input type="radio" id="option1" name="select" value="Travel Consultancy">
+              <input type="radio" id="option6" name="select" value="Travel Consultancy">
               <label for="option1">Travel Consultancy</label>
              </li>
              <li>
-              <input type="radio" id="option2" name="select" value="Home cleaning">
+              <input type="radio" id="option7" name="select" value="Home cleaning">
               <label for="option2">Home cleaning</label>
              </li>
              <li>
-              <input type="radio" id="option3" name="select" value="Office cleaning">
+              <input type="radio" id="option8" name="select" value="Office cleaning">
               <label for="option3">Office cleaning</label>
              </li>
              <li>
-              <input type="radio" id="option5" name="select" value="Window cleaning">
+              <input type="radio" id="option9" name="select" value="Window cleaning">
               <label for="option5">Window cleaning</label>
              </li>
              <li>
-              <input type="radio" id="option6" name="select" value="Dry cleaning">
+              <input type="radio" id="option10" name="select" value="Dry cleaning">
               <label for="option6">Dry cleaning</label>
+             </li>
+             <li>
+              <input type="radio" id="option11" name="select" value="Dry cleaning">
+              <label for="option6">Custom</label>
              </li>
             </ul>
             <i class="far fa-chevron-down mil-a-2"></i>

@@ -467,6 +467,75 @@ require_once('head.php') ?>
               </a>
             </div>
 
+            <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
+              <a
+                href="services"
+                class="mil-service-card mil-bg-m-4 mil-br-md">
+                <div class="mil-jcb">
+                  <img
+                    src="img/ui/icons/7.png"
+                    alt="icon"
+                    class="mil-card-icon mil-mb-30" />
+                  <span class="mil-up-text mil-m-1"></span>
+                </div>
+                <h3 class="mil-fs-30 mil-mb-20 mil-lh-110 mil-mb-30">
+                  Full house clearance
+                </h3>
+                <div>
+                  <div
+                    class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">
+                    Learn more
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
+              <a
+                href="services"
+                class="mil-service-card mil-bg-m-4 mil-br-md">
+                <div class="mil-jcb">
+                  <img
+                    src="img/ui/icons/4.png"
+                    alt="icon"
+                    class="mil-card-icon mil-mb-30" />
+                  <span class="mil-up-text mil-m-1"></span>
+                </div>
+                <h3 class="mil-fs-30 mil-mb-20 mil-lh-110 mil-mb-30">
+                  Pools cleaning
+                </h3>
+                <div>
+                  <div
+                    class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">
+                    Learn more
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
+              <a
+                href="services"
+                class="mil-service-card mil-bg-m-4 mil-br-md">
+                <div class="mil-jcb">
+                  <img
+                    src="img/ui/icons/1.png"
+                    alt="icon"
+                    class="mil-card-icon mil-mb-30" />
+                  <span class="mil-up-text mil-m-1"></span>
+                </div>
+                <h3 class="mil-fs-30 mil-mb-20 mil-lh-110 mil-mb-30">
+                  Window cleaning
+                </h3>
+                <div>
+                  <div
+                    class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">
+                    Learn more
+                  </div>
+                </div>
+              </a>
+            </div>
+
           </div>
         </div>
       </div>

@@ -89,7 +89,7 @@ require_once('head.php') ?>
          <div class="col-sm-5 mil-column mil-jcb mil-sm-mb-40">
           <h3 class="mil-fs-30 mil-mb-30 mil-lh-110">Apartment <br class="mil-sm-hidden">cleaning</h3>
           <div>
-           <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div>
+           <!-- <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div> -->
           </div>
          </div>
          <div class="col-sm-7">
@@ -111,7 +111,7 @@ require_once('head.php') ?>
          <div class="col-sm-5 mil-column mil-jcb mil-sm-mb-40">
           <h3 class="mil-fs-30 mil-mb-30 mil-lh-110">Home <br class="mil-sm-hidden">cleaning</h3>
           <div>
-           <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div>
+           <!-- <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div> -->
           </div>
          </div>
          <div class="col-sm-7">
@@ -133,7 +133,7 @@ require_once('head.php') ?>
          <div class="col-sm-5 mil-column mil-jcb mil-sm-mb-40">
           <h3 class="mil-fs-30 mil-mb-30 mil-lh-110">Office <br class="mil-sm-hidden">cleaning</h3>
           <div>
-           <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div>
+           <!-- <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div> -->
           </div>
          </div>
          <div class="col-sm-7">
@@ -155,7 +155,7 @@ require_once('head.php') ?>
          <div class="col-sm-5 mil-column mil-jcb mil-sm-mb-40">
           <h3 class="mil-fs-30 mil-mb-30 mil-lh-110">Specialized <br class="mil-sm-hidden">cleaning</h3>
           <div>
-           <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div>
+           <!-- <div class="mil-btn mil-sm mil-bg-m-3 mil-br-xl mil-hover-bri-105 mil-hover-scale">Learn more</div> -->
           </div>
          </div>
          <div class="col-sm-7">
@@ -187,111 +187,111 @@ require_once('head.php') ?>
      <div class="row">
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/2.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Booking Appointments</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/3.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Attending Appointments</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/4.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Medical Appointment</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/6.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Assisting in shopping</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/5.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Travel consultant</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/1.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Window cleaning</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/2.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Dry cleaning</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/3.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Post-construction</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/4.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Pools cleaning</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/5.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">landscaping</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/6.png" alt="icon" class="mil-card-icon mil-mr-30">
-         <h3 class="mil-fs-24 mil-lh-110">Cosmetic repairs</h3>
+         <h3 class="mil-fs-24 mil-lh-110">Compound Cleaning</h3>
         </div>
-       </a>
+       </span>
       </div>
 
       <div class="col-sm-6 col-md-4 col-xl-3 mil-mb-15 mil-up">
-       <a class="mil-service-card mil-bg-m-4 mil-br-md">
+       <span class="mil-service-card mil-bg-m-4 mil-br-md">
         <div class="mil-jcs mil-aic">
          <img src="img/ui/icons/7.png" alt="icon" class="mil-card-icon mil-mr-30">
          <h3 class="mil-fs-24 mil-lh-110">Full house clearance</h3>
         </div>
-       </a>
+       </span>
       </div>
 
      </div>
